@@ -1,10 +1,10 @@
-# ITAI_ML_FirstRepo_JosephClay
+# ITAI_ML_FirstRepo_Turing_Collective
 
 **ITAI-1371 — Classic Machine Learning · HCC**
 **Team `ML_1371_14274-4`:** Shareefah Adeola-Ogunwolu · Joseph Clay · Alexander Debusk · Yilin Leng
 
 ![Workflow](https://img.shields.io/badge/Workflow-Branch%20→%20Commit%20→%20Push%20→%20PR-blue)
-![Progress](https://img.shields.io/badge/Merged-1%20of%204-yellow)
+![Progress](https://img.shields.io/badge/Merged-2%20of%204-yellow)
 
 ---
 
@@ -18,6 +18,23 @@ Hello from [Your Full Name]
 
 > ⚠️ The instructor grades your **branch, your commit, and your merged PR.**
 > If someone else types your name in for you, you get **zero credit.**
+
+---
+
+## 📚 Pick Your Route — Two Guides Are In This Repo
+
+You do not need both. Pick whichever matches how you want to work.
+
+| If you... | Use this guide | What it covers |
+| --- | --- | --- |
+| Have VS Code, Cursor, or another IDE and are comfortable with a terminal | **[Collaborative_Git_Playbook.pdf](Collaborative_Git_Playbook.pdf)** | Clone, branch, commit, push, and open a PR using git commands locally |
+| Would rather not install anything or touch a terminal | **[Turing_Collective_Visual_GitHub_Guide.pptx](Turing_Collective_Visual_GitHub_Guide.pptx)** | The same assignment done entirely in the GitHub browser — fork, edit, and open a PR by clicking |
+
+Both routes end the same way: your own branch, your own commit, your own merged pull request. The instructor grades the Git history, not which tool produced it.
+
+**Not sure which?** If you have never used a terminal before and the deadline is close, take the browser route. It is fully valid and there is nothing to install.
+
+The command sections further down the README are the local/IDE route. The browser route lives entirely in the PPTX.
 
 ---
 
@@ -65,8 +82,8 @@ flowchart LR
 ### 1️⃣ Clone the repo
 
 ```bash
-git clone https://github.com/ClayClimate-AI/ITAI_ML_FirstRepo_JosephClay.git
-cd ITAI_ML_FirstRepo_JosephClay
+git clone https://github.com/ClayClimate-AI/ITAI_ML_FirstRepo_Turing_Collective.git
+cd ITAI_ML_FirstRepo_Turing_Collective
 ```
 
 ### 2️⃣ Create your branch
@@ -135,8 +152,8 @@ Repo page → click "Pull requests" tab
 ```
 
 **Quick links**
-- [All pull requests](https://github.com/ClayClimate-AI/ITAI_ML_FirstRepo_JosephClay/pulls?q=is%3Apr)
-- [All branches](https://github.com/ClayClimate-AI/ITAI_ML_FirstRepo_JosephClay/branches)
+- [All pull requests](https://github.com/ClayClimate-AI/ITAI_ML_FirstRepo_Turing_Collective/pulls?q=is%3Apr)
+- [All branches](https://github.com/ClayClimate-AI/ITAI_ML_FirstRepo_Turing_Collective/branches)
 
 ---
 
@@ -162,7 +179,7 @@ Repo page → click "Pull requests" tab
 | Joseph Clay | ✅ | ✅ #1 | ✅ |
 | Shareefah Adeola-Ogunwolu | ⬜ | ⬜ | ⬜ |
 | Alexander Debusk | ⬜ | ⬜ | ⬜ |
-| Yilin Leng | ⬜ | ⬜ | ⬜ |
+| Yilin Leng | ✅ | ✅ #2 | ✅ |
 
 ---
 
@@ -171,6 +188,7 @@ Repo page → click "Pull requests" tab
 | Error | Fix |
 |---|---|
 | `Permission denied ... 403` on push | You need collaborator access — ask Joseph for an invite |
+| Don't want to wait for a collaborator invite | **Fork the repo instead** — click **Fork** at the top right, work in your own copy, then open a PR back to this repo. Yilin used this route and it worked cleanly. |
 | Git rejects your password | Run `gh auth login` (GitHub CLI) or sign in through VS Code |
 | Branch not showing on GitHub | You committed but forgot to push → `git push -u origin yourname` |
 | Committed on `main` by mistake | `git checkout -b yourname` then push — the commit comes with you |
