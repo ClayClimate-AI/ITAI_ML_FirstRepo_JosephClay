@@ -4,7 +4,7 @@
 **Team `ML_1371_14274-4`:** Shareefah Adeola-Ogunwolu · Joseph Clay · Alexander Debusk · Yilin Leng
 
 ![Workflow](https://img.shields.io/badge/Workflow-Branch%20→%20Commit%20→%20Push%20→%20PR-blue)
-![Progress](https://img.shields.io/badge/Merged-2%20of%204-yellow)
+![Progress](https://img.shields.io/badge/Merged-3%20of%204-yellow)
 
 ---
 
@@ -178,7 +178,7 @@ Repo page → click "Pull requests" tab
 |---|:---:|:---:|:---:|
 | Joseph Clay | ✅ | ✅ #1 | ✅ |
 | Shareefah Adeola-Ogunwolu | ⬜ | ⬜ | ⬜ |
-| Alexander Debusk | ⬜ | ⬜ | ⬜ |
+| Alexander Debusk | ✅ | ✅ #3 | ✅ |
 | Yilin Leng | ✅ | ✅ #2 | ✅ |
 
 ---
