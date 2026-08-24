@@ -54,4 +54,6 @@ _[Alexander — add a brief description of your contribution here]_
 - **Pull Request:** #2
 
 **Contribution:**
-_[Yilin — add a brief description of your contribution here]_
+- Created fork repository (YL686) and created working branch yilin-leng
+- Added personal greeting line to hello_ml.txt in the required format
+- Opened Pull Request #2 and participated in code review for merging into main
