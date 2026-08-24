@@ -34,7 +34,7 @@ the repository's Git history for reference.
 - **Pull Request:** #4
 
 **Contribution:**
-_added my greeting to hello_ml.txt submitting pull request #4 _
+Added my greeting to hello_ml.txt, submitting pull request #4.
 
 ---
 
@@ -44,8 +44,7 @@ _added my greeting to hello_ml.txt submitting pull request #4 _
 - **Pull Request:** #3
 
 **Contribution:**
-_[Alexander - Cloned main repo and created branch with greeting for (`hello_ml.txt`) which upon review, 
-was successfully merged by the group leader with no known issues.]_
+Cloned main repo and created branch with greeting for `hello_ml.txt`, which upon review was successfully merged by the group leader with no known issues.
 
 ---
 
