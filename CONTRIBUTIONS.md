@@ -44,7 +44,8 @@ _[Shareefah — add a brief description of your contribution here]_
 - **Pull Request:** #3
 
 **Contribution:**
-_[Alexander — add a brief description of your contribution here]_
+_[Alexander - Cloned main repo and created branch with greeting for (`hello_ml.txt`) which upon review, 
+was successfully merged by the group leader with no known issues.]_
 
 ---
 
